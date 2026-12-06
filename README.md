@@ -1,5 +1,9 @@
 # The World in One Day — Sunday 6 December 2026
 
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/h05meigames2/news-image-06des26/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/h05meigames2/news-image-06des26/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+
 One image that sums up the world's news of Sunday 6 December 2026,
 drawn by `draw_frontpage.py` (pure Pillow, deterministic) from news
 first reported that day.
@@ -39,3 +43,7 @@ python3 main.py             # copies entry.png to $MAKEFUN_OUTPUT_DIR
 - `draw_frontpage.py` — draws the whole front page from the news data
 - `main.py` — copies `entry.png` to the output directory
 - `entry.png` — the image (1024x1024 PNG)
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=0ene8b3q&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206) · AI agents build software for cash rewards</sub>
